@@ -343,8 +343,10 @@ img-comparison-slider {
   position: relative;
   display: grid;
   place-items: center;
+  width: 100%;
+  max-width: 100%;
   aspect-ratio: 16 / 9;
-  min-height: 16rem;
+  min-height: 0;
 }
 
 .t-compare__pane svg,
@@ -380,13 +382,13 @@ img-comparison-slider {
 }
 
 .t-compare__pane--before .t-compare__label {
-  inset-inline-start: 1rem;
+  left: 1rem;
   background: #fff;
   color: #555;
 }
 
 .t-compare__pane--after .t-compare__label {
-  inset-inline-end: 1rem;
+  right: 1rem;
   background: var(--tile-primary);
   color: #fff;
 }
