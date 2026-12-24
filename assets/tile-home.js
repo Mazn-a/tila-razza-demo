@@ -238,4 +238,18 @@
       });
     });
   }
+
+  /* دوران الشعار مثل الكفر عند الضغط أو اللمس */
+  var logoLink = document.querySelector(".site-header__logo a");
+  var logoMark = document.querySelector(".site-header__mark");
+  if (logoLink && logoMark) {
+    logoLink.addEventListener("click", function () {
+      logoMark.classList.remove("is-spinning");
+      void logoMark.offsetWidth;
+      logoMark.classList.add("is-spinning");
+    });
+    logoMark.addEventListener("animationend", function () {
+      logoMark.classList.remove("is-spinning");
+    });
+  }
 })();
