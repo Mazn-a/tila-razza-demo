@@ -369,7 +369,6 @@ img-comparison-slider {
 .t-compare__label {
   position: absolute;
   top: 1rem;
-  z-index: 2;
   display: inline-flex;
   align-items: center;
   justify-content: center;
