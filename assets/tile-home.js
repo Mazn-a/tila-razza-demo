@@ -243,10 +243,12 @@
   var logoLink = document.querySelector(".site-header__logo a");
   var logoMark = document.querySelector(".site-header__mark");
   if (logoLink && logoMark) {
-    logoLink.addEventListener("click", function () {
+    logoLink.addEventListener("click", function (e) {
+      e.preventDefault();
       logoMark.classList.remove("is-spinning");
       void logoMark.offsetWidth;
       logoMark.classList.add("is-spinning");
+      setTimeout(function () { window.location.reload(); }, 350);
     });
     logoMark.addEventListener("animationend", function () {
       logoMark.classList.remove("is-spinning");

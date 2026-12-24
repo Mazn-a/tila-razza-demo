@@ -580,7 +580,8 @@ body:has([role="dialog"]) .whatsapp-float {
 
 .site-header__logo a span {
   display: inline-block;
-  transform: translateY(2px);
+  font-size: 1.15rem;
+  transform: translateY(4px);
 }
 
 .site-header__mark {
