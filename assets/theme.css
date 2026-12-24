@@ -374,12 +374,24 @@ img {
 }
 
 .site-footer__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
   font-size: 2rem;
   font-weight: 700;
   line-height: 1;
 }
 
-.site-footer__brand span {
+.site-footer__mark {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.site-footer__dot {
+  font-style: normal;
   color: var(--tile-accent);
 }
 
