@@ -91,9 +91,14 @@
     lenis.on("scroll", window.ScrollTrigger.update);
     gsap.ticker.add(function (time) { lenis.raf(time * 1000); });
     gsap.ticker.lagSmoothing(0);
-    document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+    document.querySelectorAll('a[href*="#"]').forEach(function (a) {
       a.addEventListener("click", function (e) {
-        var target = document.querySelector(a.getAttribute("href"));
+        var href = a.getAttribute("href") || "";
+        var hashIdx = href.indexOf("#");
+        if (hashIdx === -1) return;
+        var hash = href.slice(hashIdx);
+        if (hash.length < 2 || hash === "#cart") return;
+        var target = document.querySelector(hash);
         if (target) {
           e.preventDefault();
           lenis.scrollTo(target, { offset: -80 });
